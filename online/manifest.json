@@ -1,0 +1,45 @@
+{
+ "app": {
+  "version": "6.0",
+  "url": "https://ttsopenai-cell.github.io/tuvung3giay/TuVung3Giay.apk",
+  "notes": "Đăng nhập tài khoản, sao lưu tiến độ, góp ý, tải giọng đọc theo nhóm"
+ },
+ "content": {
+  "file": "content-9a4f3717bc.js",
+  "hash": "9a4f3717bc"
+ },
+ "packs": [
+  {
+   "id": "DAILY",
+   "title": "Giao tiếp",
+   "file": "audio-daily-ddf5292848.zip",
+   "bytes": 18841706,
+   "hash": "ddf5292848",
+   "count": 4213
+  },
+  {
+   "id": "WORK",
+   "title": "Công việc",
+   "file": "audio-work-8b12f5da81.zip",
+   "bytes": 9098358,
+   "hash": "8b12f5da81",
+   "count": 1850
+  },
+  {
+   "id": "EXAM",
+   "title": "Luyện thi",
+   "file": "audio-exam-5c9c526dbc.zip",
+   "bytes": 9834941,
+   "hash": "5c9c526dbc",
+   "count": 2000
+  },
+  {
+   "id": "TALK",
+   "title": "Hội thoại",
+   "file": "audio-talk-7e171c4eb9.zip",
+   "bytes": 2032878,
+   "hash": "7e171c4eb9",
+   "count": 305
+  }
+ ]
+}
