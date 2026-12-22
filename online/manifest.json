@@ -1,8 +1,8 @@
 {
  "app": {
-  "version": "6.0",
+  "version": "7.2",
   "url": "https://ttsopenai-cell.github.io/tuvung3giay/online/TuVung3Giay.apk",
-  "notes": "Đăng nhập tài khoản, sao lưu tiến độ, góp ý, tải giọng đọc theo nhóm"
+  "notes": "Tự tạo tài khoản ngay trong app; nền gradient đổi màu; tiếng Trung phồn thể HSK 1–4; có bản Windows"
  },
  "content": {
   "file": "content-9a4f3717bc.js",
@@ -40,6 +40,19 @@
    "bytes": 2032878,
    "hash": "7e171c4eb9",
    "count": 305
+  },
+  {
+   "id": "ZH",
+   "title": "Tiếng Trung",
+   "file": "audio-zh-7493f4a0f1.zip",
+   "bytes": 3363869,
+   "hash": "7493f4a0f1",
+   "count": 1193
   }
- ]
+ ],
+ "win": {
+  "version": "7.2",
+  "url": "https://ttsopenai-cell.github.io/tuvung3giay/online/TuVung3Giay-Windows.zip",
+  "notes": "Tự tạo tài khoản ngay trong app; nền gradient đổi màu; tiếng Trung phồn thể HSK 1–4; có bản Windows"
+ }
 }
