@@ -1,8 +1,8 @@
 {
  "app": {
-  "version": "8.0",
+  "version": "8.0.1",
   "url": "https://ttsopenai-cell.github.io/tuvung3giay/online/TuVung3Giay.apk",
-  "notes": "Tên mới Đoán Từ Vựng. Giao diện gọn, liền mạch hơn. Tiếng Trung giản thể HSK 1–4 với giọng đọc tự nhiên, câu ví dụ, hội thoại, luyện nghe và luyện thanh điệu. Có hình gợi ý."
+  "notes": "Sửa lỗi hình gợi ý chỉ hiện khung trống và phông chữ trên Android. Bản 8: tên mới, giao diện gọn hơn, tiếng Trung giản thể HSK 1–4 với giọng đọc tự nhiên."
  },
  "content": {
   "file": "content-9a4f3717bc.js",
@@ -75,8 +75,8 @@
   }
  ],
  "win": {
-  "version": "8.0",
+  "version": "8.0.1",
   "url": "https://ttsopenai-cell.github.io/tuvung3giay/online/TuVung3Giay-Windows.zip",
-  "notes": "Tên mới Đoán Từ Vựng. Giao diện gọn, liền mạch hơn. Tiếng Trung giản thể HSK 1–4 với giọng đọc tự nhiên, câu ví dụ, hội thoại, luyện nghe và luyện thanh điệu. Có hình gợi ý."
+  "notes": "Sửa lỗi hình gợi ý chỉ hiện khung trống và phông chữ trên Android. Bản 8: tên mới, giao diện gọn hơn, tiếng Trung giản thể HSK 1–4 với giọng đọc tự nhiên."
  }
 }
