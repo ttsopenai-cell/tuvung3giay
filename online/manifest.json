@@ -1,8 +1,8 @@
 {
  "app": {
-  "version": "7.2",
+  "version": "8.0",
   "url": "https://ttsopenai-cell.github.io/tuvung3giay/online/TuVung3Giay.apk",
-  "notes": "Tự tạo tài khoản ngay trong app; nền gradient đổi màu; tiếng Trung phồn thể HSK 1–4; có bản Windows"
+  "notes": "Tên mới Đoán Từ Vựng. Giao diện gọn, liền mạch hơn. Tiếng Trung giản thể HSK 1–4 với giọng đọc tự nhiên, câu ví dụ, hội thoại, luyện nghe và luyện thanh điệu. Có hình gợi ý."
  },
  "content": {
   "file": "content-9a4f3717bc.js",
@@ -42,6 +42,30 @@
    "count": 305
   },
   {
+   "id": "ZH1",
+   "title": "Tiếng Trung HSK 1–3",
+   "file": "audio-zh1-4cedc5ad6f.zip",
+   "bytes": 11598649,
+   "hash": "4cedc5ad6f",
+   "count": 2005
+  },
+  {
+   "id": "ZH4",
+   "title": "Tiếng Trung HSK 4",
+   "file": "audio-zh4-8a0626d69c.zip",
+   "bytes": 12955727,
+   "hash": "8a0626d69c",
+   "count": 2090
+  },
+  {
+   "id": "ZHT",
+   "title": "Hội thoại tiếng Trung",
+   "file": "audio-zht-ef6b4dfc12.zip",
+   "bytes": 1523743,
+   "hash": "ef6b4dfc12",
+   "count": 160
+  },
+  {
    "id": "ZH",
    "title": "Tiếng Trung",
    "file": "audio-zh-7493f4a0f1.zip",
@@ -51,8 +75,8 @@
   }
  ],
  "win": {
-  "version": "7.2",
+  "version": "8.0",
   "url": "https://ttsopenai-cell.github.io/tuvung3giay/online/TuVung3Giay-Windows.zip",
-  "notes": "Tự tạo tài khoản ngay trong app; nền gradient đổi màu; tiếng Trung phồn thể HSK 1–4; có bản Windows"
+  "notes": "Tên mới Đoán Từ Vựng. Giao diện gọn, liền mạch hơn. Tiếng Trung giản thể HSK 1–4 với giọng đọc tự nhiên, câu ví dụ, hội thoại, luyện nghe và luyện thanh điệu. Có hình gợi ý."
  }
 }
