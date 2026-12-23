@@ -1,8 +1,8 @@
 {
  "app": {
-  "version": "8.1",
+  "version": "8.2",
   "url": "https://ttsopenai-cell.github.io/tuvung3giay/online/TuVung3Giay.apk",
-  "notes": "Mọi từ và câu tiếng Anh, tiếng Trung đều có hình gợi ý. Sửa lỗi hình và phông chữ trên Android, tăng bảo mật."
+  "notes": "Học theo lộ trình cho tiếng Anh, tải giọng đọc một lần, thêm hướng dẫn sử dụng"
  },
  "content": {
   "file": "content-9a4f3717bc.js",
@@ -75,8 +75,8 @@
   }
  ],
  "win": {
-  "version": "8.1",
+  "version": "8.2",
   "url": "https://ttsopenai-cell.github.io/tuvung3giay/online/TuVung3Giay-Windows.zip",
-  "notes": "Mọi từ và câu tiếng Anh, tiếng Trung đều có hình gợi ý. Sửa lỗi hình và phông chữ trên Android, tăng bảo mật."
+  "notes": "Học theo lộ trình cho tiếng Anh, tải giọng đọc một lần, thêm hướng dẫn sử dụng"
  }
 }
