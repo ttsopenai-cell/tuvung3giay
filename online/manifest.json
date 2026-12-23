@@ -1,8 +1,8 @@
 {
  "app": {
-  "version": "8.0.1",
+  "version": "8.1",
   "url": "https://ttsopenai-cell.github.io/tuvung3giay/online/TuVung3Giay.apk",
-  "notes": "Sửa lỗi hình gợi ý chỉ hiện khung trống và phông chữ trên Android. Bản 8: tên mới, giao diện gọn hơn, tiếng Trung giản thể HSK 1–4 với giọng đọc tự nhiên."
+  "notes": "Mọi từ và câu tiếng Anh, tiếng Trung đều có hình gợi ý. Sửa lỗi hình và phông chữ trên Android, tăng bảo mật."
  },
  "content": {
   "file": "content-9a4f3717bc.js",
@@ -75,8 +75,8 @@
   }
  ],
  "win": {
-  "version": "8.0.1",
+  "version": "8.1",
   "url": "https://ttsopenai-cell.github.io/tuvung3giay/online/TuVung3Giay-Windows.zip",
-  "notes": "Sửa lỗi hình gợi ý chỉ hiện khung trống và phông chữ trên Android. Bản 8: tên mới, giao diện gọn hơn, tiếng Trung giản thể HSK 1–4 với giọng đọc tự nhiên."
+  "notes": "Mọi từ và câu tiếng Anh, tiếng Trung đều có hình gợi ý. Sửa lỗi hình và phông chữ trên Android, tăng bảo mật."
  }
 }
